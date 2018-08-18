@@ -5,4 +5,4 @@ Work in progress.
 * Create examples.
 * Create code, utils and other documentation.
 * Create components documentation.
-* Create bestpractice documentation.
+* Create tutorials documentation.
