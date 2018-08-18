@@ -1,7 +1,7 @@
 ## Navigation
 
-1. [Main](wiki)
-2. [Tutorials](wiki/Tutorials)
+1. [Main](/)
+2. [Tutorials](Tutorials)
 3. Examples
 4. Roadmap
 5. Documentation
