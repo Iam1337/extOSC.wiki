@@ -1,4 +1,3 @@
-## Tools
 With **extOSC**, you get three useful tools:
 
 * [**OSC Console**](/Iam1337/extOSC/wiki/OSC-Console) - console for tracking sending and receiving OSC packages.
