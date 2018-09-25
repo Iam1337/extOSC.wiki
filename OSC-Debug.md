@@ -1,1 +1,1 @@
-Work in progress.
+OSC Debug allows you to simulate the transmitting or receiving of packets through specific Transmitters or Receivers.
