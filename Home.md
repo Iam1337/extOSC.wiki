@@ -10,6 +10,6 @@ extOSC is a tool dedicated to simplify creation of applications with OSC protoco
 2. [Tutorials](/Iam1337/extOSC/wiki/Tutorials)
 3. [Examples](/Iam1337/extOSC/wiki/Examples)
 4. [Tools](/Iam1337/extOSC/wiki/Tools)
-5. [Roadmap](/Iam1337/extOSC/wiki/Roadmap)
+5. [Roadmap](/Iam1337/extOSC/projects/1)
 6. [Components](/Iam1337/extOSC/wiki/Components)
 7. [Issues](/Iam1337/extOSC/wiki/Issues)
